@@ -1,0 +1,7 @@
+﻿  main.cpp
+C:\Users\Krajes\source\repos\SDL2JAZDA\SDL2JAZDA\main.cpp(119,22): warning C4477: 'fscanf' : format string '%d' requires an argument of type 'int *', but variadic argument 1 has type 'bool *'
+C:\Users\Krajes\source\repos\SDL2JAZDA\SDL2JAZDA\main.cpp(112,13): warning C4101: 'x': unreferenced local variable
+C:\Users\Krajes\source\repos\SDL2JAZDA\SDL2JAZDA\main.cpp(262,38): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+C:\Users\Krajes\source\repos\SDL2JAZDA\SDL2JAZDA\main.cpp(512,15): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+C:\Users\Krajes\source\repos\SDL2JAZDA\SDL2JAZDA\main.cpp(631,18): warning C4244: 'initializing': conversion from 'double' to 'int', possible loss of data
+  SDL2JAZDA.vcxproj -> C:\Users\Krajes\source\repos\SDL2JAZDA\x64\Debug\SDL2JAZDA.exe
